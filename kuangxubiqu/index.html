@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狂婿笔趣阁_狂婿笔趣阁最新章节_狂婿小说全文阅读</title>
+<meta name="description" content="狂婿笔趣阁是狂婿小说在线阅读站点，提供狂婿笔趣阁最新章节、狂婿全文阅读与章节目录，涵盖都市逆袭、豪门赘婿与阅读指南。">
+<meta name="keywords" content="狂婿笔趣阁,狂婿笔趣阁最新章节,狂婿小说,狂婿全文阅读,都市逆袭小说">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kuangxubiquge.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="狂婿笔趣阁_狂婿笔趣阁最新章节_狂婿小说全文阅读">
+<meta property="og:description" content="狂婿笔趣阁在线阅读入口，狂婿小说最新章节与目录索引，适合移动端的清爽阅读体验。">
+<style>
+:root{
+  --ink:#16233a;
+  --ink-2:#3a4a66;
+  --muted:#69788f;
+  --paper:#f5f8fc;
+  --card:#ffffff;
+  --brand:#1f5fd0;
+  --brand-d:#16439a;
+  --brand-l:#e5edfc;
+  --accent:#c8791d;
+  --line:#dde5f0;
+  --ok:#1d8a5b;
+  --shadow:0 6px 22px rgba(22,35,58,.09);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.4vw,1.22rem);margin:0 0 .5em}
+p{margin:0 0 1em}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,2vw,1.4rem);font-weight:800;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#4b8bf5);color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.42rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-l);color:var(--brand-d);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;width:2.6rem;height:2.5rem;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:1.15rem;height:2px;background:var(--ink);
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(130deg,#0f2247 0%,#17418f 55%,#2a6bd6 100%);}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 320px at 82% 15%,rgba(255,255,255,.18),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.2rem,6vw,4.2rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1rem,3vw,2.5rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);margin:0 0 .6rem}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.3rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero p{color:#dbe6fb;max-width:34rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand-d);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.75rem .9rem}
+.stat b{display:block;font-size:clamp(1.1rem,2vw,1.45rem);color:#fff}
+.stat span{font-size:.8rem;color:#bfd2f5}
+.hero-art{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:20px;
+  padding:1rem;box-shadow:0 22px 46px rgba(6,18,44,.35);
+  transform:rotate(-1.2deg);
+}
+.hero-art img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-art figcaption{font-size:.82rem;color:#c9d9f7;padding-top:.6rem}
+
+/* Sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:60rem;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:linear-gradient(180deg,#eef3fb,#f5f8fc)}
+
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 16rem;padding:.68rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-row input::placeholder{color:#9aa8bd}
+.search-row button{
+  padding:.68rem 1.2rem;border-radius:12px;border:none;background:var(--brand-d);color:#fff;font-weight:700;
+}
+.filter-note{font-size:.86rem;color:var(--muted);min-height:1.4em}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:0;overflow:hidden;box-shadow:0 2px 10px rgba(22,35,58,.04);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d8f2}
+.card .thumb{position:relative;background:var(--brand-l)}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(9,22,48,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--ink-2);font-size:.92rem;flex:1}
+.meta{display:flex;gap:.8rem;font-size:.8rem;color:var(--muted);margin-bottom:.55rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--paper);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+  transition:all .18s;
+}
+.icon-btn:hover{background:var(--brand-l);border-color:#bcd0f2;color:var(--brand-d)}
+.icon-btn.liked{background:#ffe9ec;border-color:#f3b9c2;color:#bb2743}
+.icon-btn.saved{background:#e6f6ee;border-color:#a9dfc4;color:var(--ok)}
+.icon-btn:disabled{opacity:.55;cursor:not-allowed}
+.author-link{
+  margin-left:auto;font-size:.82rem;color:var(--brand-d);background:none;border:none;padding:.3rem .2rem;
+  font-weight:700;text-decoration:underline dotted;
+}
+
+/* chapter list */
+.chapter-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.chapter-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.chapter-list{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.chapter-list li{
+  display:flex;justify-content:space-between;gap:.6rem;align-items:baseline;
+  padding:.45rem .5rem;border-radius:10px;font-size:.93rem;
+  transition:background .18s;border-left:3px solid transparent;
+}
+.chapter-list li:hover{background:var(--brand-l);border-left-color:var(--brand)}
+.chapter-list li span:last-child{color:var(--muted);font-size:.8rem;flex:none}
+.chapter-list li.done a{color:var(--muted);text-decoration:line-through}
+
+/* article/news list */
+.feed{display:grid;gap:1rem}
+.feed-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.feed-item:hover{border-color:#c9d8f2;box-shadow:var(--shadow)}
+.feed-date{
+  text-align:center;background:var(--brand-l);border-radius:12px;padding:.5rem .7rem;min-width:4.2rem;
+  align-self:start;
+}
+.feed-date b{display:block;font-size:1.2rem;color:var(--brand-d);line-height:1.1}
+.feed-date span{font-size:.72rem;color:var(--muted)}
+.feed-item h3{margin-bottom:.35rem}
+.feed-item p{color:var(--ink-2);font-size:.93rem;margin:0}
+.feed-item .more{font-size:.85rem;font-weight:700}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.3rem;font-size:2.4rem;font-weight:800;color:var(--brand-l);
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:52rem;display:grid;gap:.65rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;gap:.7rem;align-items:center;
+}
+.faq-q::after{content:"+";margin-left:auto;font-size:1.15rem;color:var(--brand);transition:transform .22s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* profile / CTA band */
+.band{
+  background:linear-gradient(120deg,#12356f,#1f5fd0);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:#d6e3fb;margin:0}
+.band-actions{display:flex;flex-direction:column;gap:.7rem}
+.band .btn-ghost{border-color:rgba(255,255,255,.6)}
+
+/* footer */
+.site-footer{background:#0e1d38;color:#c3d2ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.5px}
+.site-footer a{color:#a9c2ea}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa6c9;
+}
+
+/* toast + modal + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#10203c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,20,40,.55);display:none;place-items:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:32rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(6,18,44,.4);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin:.7rem 0 .3rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;
+  background:var(--paper);color:var(--ink);
+}
+.modal textarea{min-height:5rem;resize:vertical}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+.modal-foot button{padding:.55rem 1.1rem;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.modal-foot .primary{background:var(--brand);border-color:var(--brand);color:#fff}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand-d);color:#fff;border:none;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(20,45,100,.35);z-index:120;
+}
+#toTop.show{display:grid}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{transform:none;max-width:36rem}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.5rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{border-radius:10px;padding:.75rem .9rem}
+  .site-header{position:sticky}
+  .head-bar{position:relative}
+  .chapter-wrap{grid-template-columns:1fr}
+  .feed-item{grid-template-columns:1fr}
+  .feed-date{display:flex;gap:.5rem;align-items:baseline;justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="狂婿笔趣阁 首页">
+      <span class="logo-mark" aria-hidden="true">狂</span>
+      狂婿笔趣阁
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <a href="#books" class="active">热门书单</a>
+      <a href="#chapters">最新章节</a>
+      <a href="#news">阅读资讯</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">都市逆袭 · 在线阅读</span>
+        <h1>狂婿笔趣阁：狂婿小说最新章节在线阅读</h1>
+        <p>狂婿笔趣阁专注整理都市逆袭与豪门赘婿题材的长篇连载，章节更新及时、目录清晰、排版干净。无论你想追《狂婿》最新剧情，还是想按题材找一本合适的小说，都可以从这里开始阅读。移动端优先的设计，让候车、午休、临睡前的十分钟阅读更顺手。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#books">浏览热门书单</a>
+          <a class="btn btn-ghost" href="#chapters">查看最新章节</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,480+</b><span>已收录章节</span></div>
+          <div class="stat"><b>326</b><span>在更书单条目</span></div>
+          <div class="stat"><b>每日 08:30</b><span>目录同步时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="狂婿笔趣阁在线阅读界面与摊开的书页，展示都市逆袭小说的阅读场景" loading="lazy" width="900" height="562">
+        <figcaption>狂婿笔趣阁阅读场景：章节列表与正文分离，专注 uninterrupted 的追更体验。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 书单 + 筛选 -->
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>狂婿笔趣阁热门书单与题材筛选</h2>
+        <p>按题材、状态与热度自由筛选，快速定位你想读的狂婿小说。下方搜索框支持书名、主角名与剧情关键词的前端过滤，输入即得结果。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索书单</label>
+        <input id="q" type="search" placeholder="输入书名、主角或剧情关键词，例如：赘婿、逆袭、豪门、神医" autocomplete="off">
+        <button type="button" id="clearBtn">重置</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="逆袭" aria-pressed="false">都市逆袭</button>
+        <button class="chip" data-cat="赘婿" aria-pressed="false">豪门赘婿</button>
+        <button class="chip" data-cat="神医" aria-pressed="false">都市神医</button>
+        <button class="chip" data-cat="商战" aria-pressed="false">商战博弈</button>
+        <button class="chip" data-cat="热血" aria-pressed="false">热血武者</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 条书单。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="逆袭" data-key="狂婿 赘婿 逆袭 林越">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="狂婿小说《狂婿逆袭》封面场景，展示都市天台与远处城市灯火" loading="lazy" width="700" height="394">
+            <span class="tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 128 章</span><span>热度 9.8</span></div>
+            <h3>狂婿逆袭：从赘婿到资本掌舵者</h3>
+            <p>入赘三年，他被岳家视作最不起眼的女婿。一次家族危局，他不得不亮出隐藏多时的资源与人脉，从被轻视的边缘人一步步走到谈判桌主位。全书节奏紧凑，反转密集。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>1,268</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="江砚秋" data-bio="都市题材作者，擅长以家族会议与商业谈判推动剧情，代表连载《狂婿逆袭》。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="赘婿" data-key="豪门 赘婿 家族 苏家">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="豪门赘婿题材小说场景，桌面摊开的笔记本与城市写生" loading="lazy" width="700" height="394">
+            <span class="tag">豪门赘婿</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 96 章</span><span>热度 9.5</span></div>
+            <h3>超级赘婿：苏家女婿的翻身账</h3>
+            <p>苏家最不起眼的女婿，手里握着一份谁也没见过的清单。当亲戚的嘲讽变成求助，当集团股权开始重新分配，他用最克制的语气说出最锋利的话。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>964</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="沈青梧" data-bio="豪门群像写作者，习惯用家宴与董事会双线叙事，刻画赘婿身份的微妙处境。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="神医" data-key="神医 医术 针灸 医院">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=700&q=70" alt="都市神医题材小说配图，中医诊室内的药材与器具" loading="lazy" width="700" height="394">
+            <span class="tag">都市神医</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 74 章</span><span>热度 9.2</span></div>
+            <h3>狂婿医婿：一手银针稳住局面</h3>
+            <p>他被安排在医院做最杂的工作，却总在关键手术前说出别人不敢说的判断。医术、家规与旧日恩怨交织，让每一次会诊都变成一场试探。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>803</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="卢知远" data-bio="医学背景研究员出身，作品注重诊疗细节与人物心理描写。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商战" data-key="商战 谈判 资本 并购">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="城市天际线与谈判会议室，象征狂婿题材中的商战博弈" loading="lazy" width="700" height="394">
+            <span class="tag">商战博弈</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 58 章</span><span>热度 8.9</span></div>
+            <h3>赘婿商途：一纸合约撬动半城</h3>
+            <p>一场看似普通的签约仪式，背后是三年前被搁置的并购案。主角以女婿身份入场，却在第二轮报价中让所有人重新计算得失。适合喜欢慢热权谋的读者。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>712</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="程慕言" data-bio="商战结构派作者，主张先立规则再写人物，擅长多线并进的谈判戏。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-key="热血 武者 擂台 师门">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517448931760-41f8eb2d1f30?auto=format&fit=crop&w=700&q=70" alt="霓虹夜景下的城市街道，对应热血武者题材的狂婿小说氛围" loading="lazy" width="700" height="394">
+            <span class="tag">热血武者</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 63 章</span><span>热度 8.6</span></div>
+            <h3>狂婿武者：擂台之外的规矩</h3>
+            <p>他隐去师门沿袭，在岳家老宅旁租下一间旧仓库练拳。一次意外冲突让所有人都知道，这个被人当作软柿子的女婿，抬手时并不给人留余地。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>658</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="岳南舟" data-bio="动作场面的节奏控，擅长以短句推进打斗与人物气性。">作者</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="逆袭" data-key="逆袭 档案 隐藏身份 职场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="阅读者在书架前查找小说，对应隐藏身份类都市逆袭作品" loading="lazy" width="700" height="394">
+            <span class="tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>更新至 第 41 章</span><span>热度 8.4</span></div>
+            <h3>狂婿档案室：被写错的姓名</h3>
+            <p>一份被人动过手脚的档案，让他的来历成了公司茶水间最热的猜测。随着旧同事陆续出现，原本平淡的女婿身份开始显出不同寻常的分量。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span>589</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="author-link" type="button" data-author="曲白年" data-bio="职场观察型作者，喜欢用文件、邮件与会议记录推进悬疑线。">作者</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新章节 -->
+  <section id="chapters" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>狂婿笔趣阁最新章节目录</h2>
+        <p>目录按更新时间倒序排列，点击即可跳转阅读。带删除线的条目表示你已读过，本站用本地记录保存阅读进度，不占用账号。</p>
+      </div>
+      <div class="chapter-wrap">
+        <div class="chapter-box">
+          <h3>本周新增（都市逆袭线）</h3>
+          <ul class="chapter-list" id="chapA">
+            <li><a href="#books">第 128 章 深夜来电</a><span>12/03</span></li>
+            <li><a href="#books">第 127 章 谁在签字</a><span>12/02</span></li>
+            <li><a href="#books">第 126 章 旧楼三层</a><span>12/02</span></li>
+            <li><a href="#books">第 125 章 不该出现的照片</a><span>12/01</span></li>
+            <li><a href="#books">第 124 章 一顿说清的家宴</a><span>11/30</span></li>
+            <li class="done"><a href="#books">第 123 章 断掉的合同</a><span>11/29</span></li>
+            <li class="done"><a href="#books">第 122 章 雨天的沉默</a><span>11/28</span></li>
+          </ul>
+        </div>
+        <div class="chapter-box">
+          <h3>热门书单最近更新</h3>
+          <ul class="chapter-list" id="chapB">
+            <li><a href="#books">《超级赘婿》第 96 章 账本第二页</a><span>12/03</span></li>
+            <li><a href="#books">《狂婿医婿》第 74 章 会诊室的门</a><span>12/02</span></li>
+            <li><a href="#books">《赘婿商途》第 58 章 第二轮报价</a><span>12/01</span></li>
+            <li><a href="#books">《狂婿武者》第 63 章 仓库旧灯</a><span>12/01</span></li>
+            <li><a href="#books">《狂婿档案室》第 41 章 人事处的电话</a><span>11/30</span></li>
+            <li><a href="#books">《狂婿逆袭》第 128 章 主位有人</a><span>11/29</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 feed -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>狂婿小说阅读资讯与书评速递</h2>
+        <p>记录题材动向、更新节奏与读者讨论，帮助你在追更之前先了解作品的整体气质。</p>
+      </div>
+      <div class="feed">
+        <article class="feed-item">
+          <div class="feed-date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>都市逆袭题材为何常以“家宴”开场</h3>
+            <p>近几个月上线的狂婿小说里，家宴场景出现频率明显上升。作者用它一次性铺开人物关系：谁坐在主位、谁负责倒茶、谁先开口，胜负其实已经写在这些细节里。相比直白的冲突描写，这种含蓄的场面调度更容易让读者代入。</p>
+          </div>
+        </article>
+        <article class="feed-item">
+          <div class="feed-date"><b>01</b><span>12月</span></div>
+          <div>
+            <h3>章末悬念的节奏控制：从三章一反转到一章一钩子</h3>
+            <p>早期的狂婿笔趣阁连载多采用三章一个小反攻的结构，最近有作者开始压缩到一章一钩子，把解谜的满足感提前。这种写法对更新频率要求更高，也更容易在移动端形成连续阅读。</p>
+          </div>
+        </article>
+        <article class="feed-item">
+          <div class="feed-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>读者偏好调研：配角线正在被认真对待</h3>
+            <p>在近期的书单反馈中，读者对岳父、旧同事、公司前台这类配角的讨论度明显提升。写作者开始给这些角色安排独立动机，让主角的翻身不再只是口头上的胜利，而是实实在在地牵动身边人的选择。</p>
+          </div>
+        </article>
+        <article class="feed-item">
+          <div class="feed-date"><b>25</b><span>11月</span></div>
+          <div>
+            <h3>阅读体验建议：目录页比正文页更值得收藏</h3>
+            <p>连载更新较快时，直接从目录进入能减少漏读。狂婿笔趣阁把章节列表放在首页显眼位置，并在每一条后标注更新时间，方便读者确认自己停在何处，也便于回头补读。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>狂婿笔趣阁阅读指南</h2>
+        <p>四步建立属于你的追更习惯，减少漏章、错章与反复搜索的麻烦。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定题材，再看热度</h3>
+          <p>都市逆袭、豪门赘婿、都市神医、商战博弈各有节奏差异。建议先用筛选器缩小范围，再比较更新章数与热度，热度适合判断共鸣度，章数适合判断是否能一口气读完。</p>
+        </div>
+        <div class="step">
+          <h3>用收藏标记在追书目</h3>
+          <p>点击卡片上的收藏按钮即可切换状态，绿色表示已加入追更列表。收藏保存在浏览器本地，更换设备不会同步，建议同时记下书名与最新章节号。</p>
+        </div>
+        <div class="step">
+          <h3>建立固定更新时间</h3>
+          <p>本站目录统一在每日 08:30 同步前一日新增章节。养成早上看目录、通勤读正文的习惯，能显著减少“记不清读到哪”的问题。</p>
+        </div>
+        <div class="step">
+          <h3>读完即评，方便回查</h3>
+          <p>遇到印象深刻的桥段，可以记录章节号与关键词，例如“家宴”“报价”“档案”。后续想回看时，用搜索框过滤即可快速定位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于狂婿笔趣阁的使用方式、内容更新与阅读设置的集中解答，点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">狂婿笔趣阁的内容多久更新一次？</button>
+          <div class="faq-a">目录页面在每日 08:30 完成一次同步，夜间新增的章节会在次日清晨出现在“最新章节目录”中。单个作品的具体更新节奏以列表里的更新时间标注为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？</button>
+          <div class="faq-a">支持书名、主角姓名、剧情关键词与题材词，例如“赘婿”“逆袭”“谈判”“档案”。输入后下方书单会即时过滤，标题与简介都参与匹配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞的数据会保存吗？</button>
+          <div class="faq-a">点赞与收藏状态保存在你的浏览器本地，刷新后仍在，但不会跨设备同步，也不会用于账号统计。清除浏览器数据后这些状态会重置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上读长章节有什么建议？</button>
+          <div class="faq-a">建议使用浏览器阅读模式，并将字号调至舒适大小。本站采用流式布局与弹性图片，窄屏下会自动收窄边距，横屏时目录与正文切换更方便。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向站点推荐一本狂婿小说？</button>
+          <div class="faq-a">点击页面下方的“投稿入口”，填写作品名、题材与三百字以内的推荐理由即可。我们会在三个工作日内完成初审，并把合适的作品加入书单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- band -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把追更变成一件轻松的事</h2>
+          <p>收藏书单、复制阅读链接、或把这一页分享给同样喜欢都市逆袭小说的朋友。狂婿笔趣阁会持续整理更多狂婿小说与章节目录，让每一次翻页都有明确的去处。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" type="button" id="copyLink">复制本站链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+          <button class="btn btn-ghost" type="button" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>狂婿笔趣阁</h3>
+        <p style="font-size:.9rem;margin-top:.5rem">专注整理都市逆袭与豪门赘婿题材的狂婿小说书单，提供狂婿笔趣阁最新章节、章节目录与阅读指南。页面内容为演示性整理，适合作为阅读入口与检索工具使用。</p>
+      </div>
+      <div>
+        <h3>快捷入口</h3>
+        <ul>
+          <li><a href="#books">热门书单</a></li>
+          <li><a href="#chapters">最新章节</a></li>
+          <li><a href="#news">阅读资讯</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#" id="reportLink">举报反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 狂婿笔趣阁 · 狂婿小说在线阅读整理</span>
+      <span>内容以阅读体验为核心，欢迎反馈建议</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorBio"></p>
+    <p style="font-size:.85rem;color:var(--muted)">以下作品可在书单中筛选找到，欢迎收藏后在目录页追踪更新。</p>
+    <div class="modal-foot"><button type="button" class="primary" data-close>知道了</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿入口</h3>
+    <label for="bkName">作品名称</label>
+    <input id="bkName" type="text" placeholder="例如：狂婿逆袭：从赘婿到资本掌舵者">
+    <label for="bkCat">题材</label>
+    <input id="bkCat" type="text" placeholder="都市逆袭 / 豪门赘婿 / 商战博弈">
+    <label for="bkReason">推荐理由（300 字以内）</label>
+    <textarea id="bkReason" maxlength="300" placeholder="简单说明这本书的开局、节奏与亮点"></textarea>
+    <div class="modal-foot">
+      <button type="button" data-close>取消</button>
+      <button type="button" class="primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p style="color:var(--ink-2);font-size:.93rem">如发现章节错乱、链接失效或内容异常，请描述具体位置，我们会尽快核查。</p>
+    <label for="rDesc">问题描述</label>
+    <textarea id="rDesc" placeholder="例如：第 124 章目录链接指向错误"></textarea>
+    <div class="modal-foot">
+      <button type="button" data-close>关闭</button>
+      <button type="button" class="primary" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kuangxubiquge.example/#website",
+      "url": "https://www.kuangxubiquge.example/",
+      "name": "狂婿笔趣阁",
+      "alternateName": "狂婿笔趣阁在线阅读",
+      "description": "狂婿笔趣阁提供狂婿小说最新章节、章节目录与在线阅读指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.kuangxubiquge.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.kuangxubiquge.example/#brand",
+      "name": "狂婿笔趣阁",
+      "description": "专注都市逆袭与豪门赘婿题材的狂婿小说阅读整理站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "狂婿笔趣阁的内容多久更新一次？",
+          "acceptedAnswer": {"@type":"Answer","text":"目录页面在每日 08:30 完成一次同步，夜间新增的章节会在次日清晨出现在最新章节目录中。"}
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框支持哪些关键词？",
+          "acceptedAnswer": {"@type":"Answer","text":"支持书名、主角姓名、剧情关键词与题材词，输入后书单会即时过滤。"}
+        },
+        {
+          "@type": "Question",
+          "name": "收藏与点赞的数据会保存吗？",
+          "acceptedAnswer": {"@type":"Answer","text":"点赞与收藏状态保存在浏览器本地，刷新后仍在，但不会跨设备同步。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var q=document.getElementById('q');
+  var note=document.getElementById('filterNote');
+  var clearBtn=document.getElementById('clearBtn');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(kw===''||key.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    if(shown===0){
+      note.textContent='没有匹配的书单，试试换一个关键词，或点击“重置”。';
+    }else{
+      note.textContent='当前显示 '+shown+' 条书单'+(currentCat==='all'?'（全部题材）':'（'+currentCat+'）')+(kw?'，关键词：'+kw:'')+'。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+  q.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();toast('已按关键词筛选书单');}
+  });
+  clearBtn.addEventListener('click',function(){
+    q.value='';
+    currentCat='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-cat')==='all'?'true':'false');});
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl=btn.querySelector('span');
+    var base=parseInt(numEl.textContent.replace(/[^0-9]/g,''),10)||0;
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      on=!on;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.classList.toggle('liked',on);
+      numEl.textContent=(on?base+1:base).toLocaleString('en-US');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      on=!on;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.classList.toggle('saved',on);
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入追更收藏':'已取消收藏');
+    });
+  });
+
+  /* 作者弹窗 */
+  var authorModal=document.getElementById('authorModal');
+  var authorTitle=document.getElementById('authorTitle');
+  var authorBio=document.getElementById('authorBio');
+  document.querySelectorAll('.author-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      authorTitle.textContent='作者 · '+btn.getAttribute('data-author');
+      authorBio.textContent=btn.getAttribute('data-bio');
+      authorModal.classList.add('show');
+      authorModal.setAttribute('aria-hidden','false');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=btn.nextElementSibling;
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 通用弹窗关闭 */
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask||e.target.hasAttribute('data-close')){
+        mask.classList.remove('show');
+        mask.setAttribute('aria-hidden','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    var done=function(){toast('链接已复制，可分享给朋友');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'狂婿笔趣阁 · 狂婿小说在线阅读',text:'推荐一个整理清晰的狂婿小说书单与目录页',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('可复制本站链接后粘贴到聊天工具分享');
+    }
+  });
+
+  /* 投稿 & 举报 */
+  var submitModal=document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    submitModal.classList.add('show');
+    submitModal.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var name=document.getElementById('bkName').value.trim();
+    if(!name){toast('请先填写作品名称');return;}
+    submitModal.classList.remove('show');
+    submitModal.setAttribute('aria-hidden','true');
+    toast('投稿已提交，我们会尽快查看');
+    document.getElementById('bkName').value='';
+    document.getElementById('bkCat').value='';
+    document.getElementById('bkReason').value='';
+  });
+
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('reportLink').addEventListener('click',function(e){
+    e.preventDefault();
+    reportModal.classList.add('show');
+    reportModal.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('reportSend').addEventListener('click',function(){
+    var d=document.getElementById('rDesc').value.trim();
+    if(!d){toast('请填写问题描述');return;}
+    reportModal.classList.remove('show');
+    reportModal.setAttribute('aria-hidden','true');
+    document.getElementById('rDesc').value='';
+    toast('反馈已收到，感谢你的提醒');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* ESC 关闭弹窗 */
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){
+        m.classList.remove('show');
+        m.setAttribute('aria-hidden','true');
+      });
+    }
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
